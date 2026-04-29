@@ -66,7 +66,7 @@ A robust, real-time end-to-end data engineering pipeline designed to ingest, pro
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Youssefzrr/amazon-reviews-sentiment.git
+   https://github.com/helqadiri03/Amazon-Reviews-Sentiment-Analysis-Pipeline.git
    cd amazon-reviews-sentiment
    ```
 
